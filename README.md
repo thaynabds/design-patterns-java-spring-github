@@ -1,3 +1,5 @@
+> 🔗 **Demonstração ao vivo:** https://thaynabdstec.com/clientes-demo/
+
 # Design Patterns com Java e Spring
 
 Projeto autoral desenvolvido para o desafio **Design Patterns com Java: Dos Clássicos (GoF) ao Spring Framework**, do Bootcamp DIO Java AI Copilot.
