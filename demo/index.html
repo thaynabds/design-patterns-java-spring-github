@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Demonstração · API de clientes · thaynabdstec</title>
+<meta name="description" content="Demonstração ao vivo da API de clientes com padrões de projeto: entre, cadastre um cliente e veja a lista.">
+<link rel="canonical" href="https://thaynabdstec.com/clientes-demo/">
+<link rel="icon" href="icone.webp">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header class="topo"><nav class="nav" aria-label="Menu"><a class="marca" href="https://thaynabdstec.com/"><img src="icone.webp" alt="" width="36" height="36">thaynabdstec</a></nav></header>
+<main id="conteudo">
+<section class="heroi"><div>
+  <p class="papel"><span aria-hidden="true">🧩</span> API de clientes com padrões de projeto</p>
+  <p class="chamada">Spring Boot · gateway · JWT · endereço por CEP</p>
+  <p class="intro">Demonstração real: a API roda no servidor de Thayná. Entre com o usuário e a senha de demonstração, cadastre um cliente e veja a lista.</p>
+  <p class="intro"><strong>Usuário:</strong> admin · <strong>Senha:</strong> admin123</p>
+</div></section>
+
+<section id="entrar"><h2>1. Entrar</h2>
+  <form id="form-login" class="formulario">
+    <label>Usuário <input name="usuario" value="admin" autocomplete="username" required></label>
+    <label>Senha <input name="senha" type="password" value="admin123" autocomplete="current-password" required></label>
+    <button class="botao" type="submit">Entrar na API</button>
+  </form>
+  <p id="status-login" class="intro" role="status"></p>
+</section>
+
+<section id="cadastrar" hidden><h2>2. Cadastrar cliente</h2>
+  <form id="form-cliente" class="formulario">
+    <label>Nome <input name="name" required maxlength="120"></label>
+    <label>E-mail <input name="email" type="email" required maxlength="120"></label>
+    <label>Documento (CPF ou CNPJ) <input name="document" required maxlength="18"></label>
+    <label>Tipo
+      <select name="customerType"><option value="INDIVIDUAL">Pessoa física</option><option value="BUSINESS">Pessoa jurídica</option></select>
+    </label>
+    <label>CEP <input name="cep" required maxlength="9" placeholder="50030-000"></label>
+    <label>Número <input name="number" required maxlength="10"></label>
+    <button class="botao" type="submit">Cadastrar</button>
+  </form>
+  <p id="status-cliente" class="intro" role="status"></p>
+</section>
+
+<section id="lista" hidden><h2>3. Clientes cadastrados</h2>
+  <button class="botao secundario" id="atualizar" type="button">Atualizar lista</button>
+  <ul id="clientes" class="contatos"></ul>
+</section>
+</main>
+<footer class="rodape"><p>© 2026 Thayná Batista da Silva · <a href="https://thaynabdstec.com/">Voltar ao portfólio</a></p></footer>
+<script src="demo.js" defer></script>
+</body>
+</html>
