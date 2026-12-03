@@ -2,6 +2,8 @@
 
 # Design Patterns com Java e Spring
 
+<!-- testes -->[![Testes](https://img.shields.io/badge/testes-2%20automatizados-2e7d32)](.github/workflows/testes.yml)<!-- /testes -->
+
 Projeto autoral desenvolvido para o desafio **Design Patterns com Java: Dos Clássicos (GoF) ao Spring Framework**, do Bootcamp DIO Java AI Copilot.
 
 A proposta é demonstrar padrões de projeto em uma API REST organizada em microsserviços, combinando Java, Spring Boot, Spring Cloud Gateway, persistência, validação, testes, Docker e documentação OpenAPI.
