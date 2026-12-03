@@ -1,0 +1,29 @@
+name: testes
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  maven:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        servico: [address-service, api-gateway, customer-service]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+          cache: maven
+      - run: mvn -B -f ${{ matrix.servico }}/pom.xml verify
+  contador:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Contador de testes do README em dia
+        run: node --test scripts/contar-testes.test.mjs && node scripts/contar-testes.mjs --verificar
