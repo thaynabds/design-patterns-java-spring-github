@@ -2,7 +2,7 @@
 
 # Design Patterns com Java e Spring
 
-<!-- testes -->[![Testes](https://img.shields.io/badge/testes-2%20automatizados-2e7d32)](.github/workflows/testes.yml)<!-- /testes -->
+<!-- testes -->[![Testes](https://img.shields.io/badge/testes-9%20automatizados-2e7d32)](.github/workflows/testes.yml)<!-- /testes -->
 
 Projeto autoral desenvolvido para o desafio **Design Patterns com Java: Dos Clássicos (GoF) ao Spring Framework**, do Bootcamp DIO Java AI Copilot.
 
